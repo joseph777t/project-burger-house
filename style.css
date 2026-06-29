@@ -1,0 +1,95 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+}
+
+.section-title {
+  font-weight: bold;
+  margin-bottom: 2rem;
+  color: #222;
+}
+
+
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+              url("images/stea.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 1.2rem;
+}
+
+
+.menu-img,
+.about-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+.card {
+  border: none;
+  border-radius: 12px;
+}
+
+.card-title {
+  font-weight: bold;
+}
+
+.card-text {
+  color: #555;
+}
+
+
+#apropos {
+  background-color: #f8f9fa;
+}
+
+
+#contact form {
+  background: white;
+}
+
+#contact .form-control {
+  border-radius: 8px;
+  padding: 12px;
+}
+
+#contact .btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+  background: #212529;
+  color: white;
+}
+
+.social-icons a {
+  color: white;
+  font-size: 1.3rem;
+  margin-left: 12px;
+  text-decoration: none;
+}
+
+.social-icons a:hover {
+  color: #ffc107;
+}
